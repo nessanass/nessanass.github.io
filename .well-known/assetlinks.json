@@ -1,9 +1,23 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "io.github.nessanass.valtera",
+      "sha256_cert_fingerprints": [
+        "13:57:E3:2E:1D:39:EA:99:8E:B4:39:41:D7:3C:D2:13:AA:4B:B6:FA:06:C4:9E:6E:7C:4E:20:7B:2E:A9:12:BA"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.nessanass.kilometrage",
       "sha256_cert_fingerprints": [
         "13:57:E3:2E:1D:39:EA:99:8E:B4:39:41:D7:3C:D2:13:AA:4B:B6:FA:06:C4:9E:6E:7C:4E:20:7B:2E:A9:12:BA"
       ]
